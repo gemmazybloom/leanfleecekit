@@ -9,6 +9,8 @@ static void run_ops() {
     valid_parentheses_sequence();
     wiggle_sort_adjacent();
     measure_golomb_rice_length();
+    balanced_sum();
+    compute_median_absolute_deviation();
 }
 
 int main() {
