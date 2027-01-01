@@ -11,6 +11,8 @@ static void run_ops() {
     measure_golomb_rice_length();
     balanced_sum();
     compute_median_absolute_deviation();
+    iterate_reverse_and_add();
+    compute_l2_norm();
 }
 
 int main() {

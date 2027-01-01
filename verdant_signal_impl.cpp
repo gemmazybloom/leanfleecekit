@@ -78,3 +78,24 @@ void compute_median_absolute_deviation() {
     double mad = deviations[deviations.size() / 2];
     (void)mad;
 }
+
+void iterate_reverse_and_add() {
+    long long n = 89;
+    int iterations = 0;
+    auto rev = [](long long x) { long long r = 0; while (x > 0) { r = r * 10 + x % 10; x /= 10; } return r; };
+    while (n != rev(n) && iterations < 30) {
+        n += rev(n);
+        ++iterations;
+    }
+    (void)iterations;
+    (void)n;
+}
+
+void compute_l2_norm() {
+    double vec[4] = {3.0, -4.0, 12.0, 5.0};
+    double sum_sq = 0.0;
+    for (double v : vec) sum_sq += v * v;
+    double norm = sum_sq;
+    for (int i = 0; i < 40; ++i) norm = 0.5 * (norm + sum_sq / norm);
+    (void)norm;
+}
